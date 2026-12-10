@@ -10,13 +10,12 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 ```
-men_stepped_on_the_moon = input("Enter a string: ")
-print(men_stepped_on_moon)
+men_stepped_on_the_moon=input()
+print(men_stepped_on_the_moon)
 ```
-
 ## Output
-![WhatsApp Image 2025-04-30 at 15 19 25_b973f263](https://github.com/user-attachments/assets/bbf08227-3229-48e5-99e1-7a9f2f4bc7ff)
+![image](https://github.com/user-attachments/assets/4f908af4-3ede-436b-ab3a-ce1aa9a7adc4)
 
 
 ## Result
-Thus the program to read a string from the user and then print it has been executed successfully.
+Thus,the Python program to read a string from the user and then print it is created successfully.
